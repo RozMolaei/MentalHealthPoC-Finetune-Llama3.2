@@ -1,0 +1,5 @@
+.\.venv\Scripts\activate
+
+streamlit run dr_amelia_app.py
+
+My patient feels overwhelmed by work and is showing signs of burnout.
